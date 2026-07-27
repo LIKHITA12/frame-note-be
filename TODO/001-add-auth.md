@@ -11,10 +11,10 @@ Acceptance Criteria:
 4. Unit tests exist for auth flows and access control.
 
 Files to update:
-- `frame-note-be/app/config.py`
-- `frame-note-be/app/database.py`
-- `frame-note-be/app/router.py`
-- `frame-note-be/app/main.py`
+- `app/config.py`
+- `app/database.py`
+- `app/router.py`
+- `app/main.py`
 
 Suggested steps:
 1. Add `users` table and Alembic migration.
